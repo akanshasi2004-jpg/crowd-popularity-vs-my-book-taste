@@ -23,7 +23,10 @@ My least popular books (low group) got an average of 3.39 from me. My mid and hi
 
 I also checked the link between how many people rated a book and how I rated it. The Pearson's correlation was 0.32 while the Spearman's correlation was 0.37. Both are positive but weak to medium. It displayed the same result between my rating of books and their popularity. 
 
-This is only 27 books (9 per group), so it's a hint, not a proved pattern of what I like. I also picked these books myself, so my ratings lean high and might be slighyly biased.
+This is only 27 books (9 per group), so it's a hint, not a proved pattern of what I like. I also picked these books myself, so my ratings lean high and might be slightly biased.
+
+![Popularity vs my rating](popularity_vs_taste.png)
+
 
 ## Recommendation
 
